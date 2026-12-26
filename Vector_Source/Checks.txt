@@ -1,0 +1,46 @@
+Godot Engine v4.8.stable.mono.official.6b1d9928d - https://godotengine.org
+OpenGL API 3.3.0 - Build 32.0.101.7088 - Compatibility - Using Device: Intel - Intel(R) Iris(R) Xe Graphics
+
+PASS Spawn
+Anchors (-27.03011, 43.37553, 101.0)  (25.44856, 28.67945, 106.5)
+PASS Two hits
+PASS Independent points
+PASS Hook travel
+PASS Auto pull
+PASS Lift
+PASS Single release
+PASS Momentum
+PASS Pause
+PASS W without a hook cannot lift
+PASS S reverse down
+PASS Right input
+PASS Left reversal
+PASS Anchor prior to occlusion
+PASS Obstruction is present
+PASS Occlusion preserves anchor
+PASS No free flight on repeated boosts
+PASS Lower hook selected
+PASS W and gas cannot lift with lower hook
+Heights [21.1835803985596, 25.5904083251953]
+PASS W strengthens a high pull
+PASS Held thrust 0.2 s
+PASS Continuous fuel use
+PASS Release stops gas
+PASS Regeneration and limit
+S neutral W [17.7958831787109, 24.6156425476074, 31.5774803161621]
+PASS Steering with held gas
+PASS Gate edge
+PASS Gate miss
+PASS Aim assist corrects a miss
+PASS Manual aim mode
+PASS Audio buffers
+PASS Rescue from water
+PASS Finish
+PASS Record
+BENCH (1152, 648) false 1 33.3186
+BENCH (1152, 648) false 2 33.2973833333333
+BENCH (1152, 648) false 3 33.37555
+BENCH (1152, 648) true 1 33.1345833333333
+BENCH (1152, 648) true 2 32.9804666666667
+BENCH (1152, 648) true 3 33.1319
+END failures=0

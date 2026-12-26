@@ -1,0 +1,17 @@
+@startuml
+skinparam monochrome true
+left to right direction
+actor Игрок as Player
+rectangle "Тренажёр Вектор" {
+usecase "Выбрать режим" as U0
+usecase "Управлять тросами и газом" as U1
+usecase "Приостановить полёт" as U2
+usecase "Повторить попытку" as U3
+usecase "Просмотреть рекорд" as U4
+}
+Player -- U0
+Player -- U1
+Player -- U2
+Player -- U3
+Player -- U4
+@enduml

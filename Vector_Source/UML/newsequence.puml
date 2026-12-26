@@ -1,0 +1,13 @@
+@startuml
+skinparam monochrome true
+participant Godot
+participant Arena
+participant Pilot
+Godot -> Arena : _physics_process(dt)
+opt полёт активен
+Arena -> Pilot : Fly(dt, stick, boost)
+Pilot --> Arena : Возврат управления
+end
+Arena -> Arena : Проверка ворот
+Arena --> Godot : Выход из обработчика
+@enduml

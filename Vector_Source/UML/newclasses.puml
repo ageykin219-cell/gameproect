@@ -1,0 +1,27 @@
+@startuml
+skinparam monochrome true
+class Node3D
+class CharacterBody3D
+class Arena {
++ player : Pilot
++ gate : int
++ elapsed : float
++ reset(timed)
++ attach(i)
++ release(i)
++ check_gate(old,now)
+}
+class Pilot {
+- gas : float
+- anchors : Vector3[]
+- active : bool[]
+- travel : float[]
++ Fly(seconds,stick,boost)
++ Aim(index)
++ Crossed(from,to,centre)
+- Pull(i,v,dt)
+}
+Node3D <|-- Arena
+CharacterBody3D <|-- Pilot
+Arena "1" *-- "1" Pilot
+@enduml
